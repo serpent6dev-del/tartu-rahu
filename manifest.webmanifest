@@ -1,0 +1,37 @@
+{
+  "name": "Tartu rahu",
+  "short_name": "Tartu rahu",
+  "description": "Juhi Eesti delegatsiooni rahuläbirääkimistel 1919–1920. The Peace of Tartu: lead the Estonian delegation. Serpent 6 Dev.",
+  "lang": "et",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#000000",
+  "theme_color": "#16180f",
+  "categories": [
+    "games",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
